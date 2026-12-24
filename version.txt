@@ -1,7 +1,7 @@
 # RoadToolkit 업데이트 정보 (UTF-8 로 저장)
 # 올리는 순서: 1) 릴리스에 RoadToolkit.zip 먼저 올림  2) 아래 SHA256 채움  3) 이 파일을 맨 마지막에 push
 # SHA256 구하기 (PowerShell):  Get-FileHash RoadToolkit.zip -Algorithm SHA256
-VERSION=3.6.1
+VERSION=3.7.0
 DATE=2026-12-19
 NOTES=[v3.6.1] [논리오류검수] 결과를 창에서 표로 보고 사유까지 적기. 연장 0·없는 날짜·RDID 글자·파일끼리 겹친 RDID·글자 깨짐·SERN 과 파일명 다름 등을 새로 잡음
 NOTES=[v3.6.1] [검수오류 자동수정] 다시 돌리면 지난 결과와 섞이던 것, 연장 0 을 안 고치던 것. [모든 도구] 오류 안내를 우리말로
